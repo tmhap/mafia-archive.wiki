@@ -3,11 +3,11 @@
 | 1 | 20132 | BTN Mafia #revisited | joeytribbiani | Mafia | [:white_check_mark:  (text only)](../../blob/main/btn/btn-1.md) | 
 | 2 | 20297 | The Bloody Affair | Faith | Town | :white_large_square: (image gone) |
 | 3 | 20348 | Wrong Turn | joeytribbiani | Mafia | [:white_check_mark: (image only)](../../blob/main/btn/btn-3.png) |
-| 4 | 20392 | When The Death Knocks On The Door | Faith | Katara the Serial Killer | :white_large_square: |
-| 5 | 20424 | Red Hill | joeytribbiani | GhostRaver the Psycho | :white_large_square: |
-| 6 | 20478 | Innocence Lost | Faith | Mafia | :white_large_square: |
-| 7 | 20530 | Stormy Times | Faith | Mafia | :white_large_square: |
-| 8 | 20559 | Merry X'mas and Happy New Year | joeytribbiani | Stalemate | :white_large_square: |
+| 4 | 20392 | When The Death Knocks On The Door | Faith | Katara the Serial Killer | [:white_check_mark: (image only)](../../blob/main/btn/btn-4.png) |
+| 5 | 20424 | Red Hill | joeytribbiani | GhostRaver the Psycho | :white_large_square: (image gone) |
+| 6 | 20478 | Innocence Lost | Faith | Mafia | :white_large_square: (image gone) |
+| 7 | 20530 | Stormy Times | Faith | Mafia | :white_large_square: (image gone) |
+| 8 | 20559 | Merry X'mas and Happy New Year | joeytribbiani | Stalemate | [:white_check_mark: (image only)](../../blob/main/btn/btn-3.png) |
 | 9 | 20613 | Death Comes to Town | GhostRaver | Mafia | :white_large_square: |
 | 10 | 20661 | The Conspiracy | Faith | Town | :white_large_square: |
 | 11 | 20726 | Boat To Nowhere | TheFranswer | Loyal Crew (Town) | :white_large_square: |
