@@ -10,13 +10,13 @@
 | 8 | 20559 | Merry X'mas and Happy New Year | joeytribbiani | Stalemate | :white_large_square: |
 | 9 | 20613 | Death Comes to Town | GhostRaver | Mafia | :white_large_square: |
 | 10 | 20661 | The Conspiracy | Faith | Town | :white_large_square: |
-| 11 |  |  |  |  | :white_large_square: |
-| 12 |  |  |  |  | :white_large_square: |
-| 13 |  |  |  |  | :white_large_square: |
-| 14 |  |  |  |  | :white_large_square: |
-| 15 |  |  |  |  | :white_large_square: |
-| 16 |  |  |  |  | :white_large_square: |
-| 17 |  |  |  |  | :white_large_square: |
-| 18 |  |  |  |  | :white_large_square: |
-| 19 |  |  |  |  | :white_large_square: |
-| 20 |  |  |  |  | :white_large_square: |
+| 11 | 20726 | Boat To Nowhere | TheFranswer | Loyal Crew (Town) | :white_large_square: |
+| 12 | 20796 | Ghost's Psycho Horror Show | GhostRaver | League of Assassins (Mafia) | :white_large_square: |
+| 13 | 20865 | Insanity | GhostRaver | Town | :white_large_square: |
+| 14 | 20920 | Prisoner Mafia | TheFranswer | Prisoners (Town) | :white_large_square: |
+| 15 | 20998 | Orc Special | orctin | Cult | :white_large_square: |
+| 16 | Lost | Game Lost due to site data Loss | nanalynch | (Mafia Expected) | :white_large_square: |
+| 17 | 21036 | 00010001 | TheFranswer | Nealefelaen the Cult Member & Katara the Witch | :white_large_square: |
+| 18 | 21114 | Old School Mafia | nanalynch | Town | :white_large_square: |
+| 19 | 21163 | Banshee | joeytribbiani and esker | Town | :white_large_square: |
+| 20 | 21217 | Shall We Play a Game? | orctin | Town | [:white_check_mark:](../../blob/main/btn/btn-20.xlsx) |
