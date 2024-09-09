@@ -9,7 +9,7 @@
 | 7 | 20530 | Stormy Times | Faith | Mafia | :white_large_square: (image gone) |
 | 8 | 20559 | Merry X'mas and Happy New Year | joeytribbiani | Stalemate | [:white_check_mark: (image only)](../../blob/main/btn/btn-8.png) |
 | 9 | 20613 | Death Comes to Town | GhostRaver | Mafia | [:white_check_mark: (image only)](../../blob/main/btn/btn-9.png) |
-| 10 | 20661 | The Conspiracy | Faith | Town | :white_large_square: |
+| 10 | 20661 | The Conspiracy | Faith | Town | [:white_check_mark:](../../blob/main/btn/btn-20.xlsx) |
 | 11 | 20726 | Boat To Nowhere | TheFranswer | Loyal Crew (Town) | :white_large_square: |
 | 12 | 20796 | Ghost's Psycho Horror Show | GhostRaver | League of Assassins (Mafia) | :white_large_square: |
 | 13 | 20865 | Insanity | GhostRaver | Town | :white_large_square: |
