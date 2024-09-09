@@ -14,9 +14,19 @@
 | 12 | 20796 | Ghost's Psycho Horror Show | GhostRaver | League of Assassins (Mafia) | :white_large_square: |
 | 13 | 20865 | Insanity | GhostRaver | Town | :white_large_square: |
 | 14 | 20920 | Prisoner Mafia | TheFranswer | Prisoners (Town) | :white_large_square: |
-| 15 | 20998 | Orc Special | orctin | Cult | :white_large_square: |
-| 16 | Lost | Game Lost due to site data Loss | nanalynch | (Mafia Expected) | :white_large_square: |
+| 15 | 20998 | Orc Special (end of game lost) | orctin | Cult | :white_large_square: |
+| 16 | Game lost | due to site data loss | nanalynch | (Mafia Expected) | :white_large_square: |
 | 17 | 21036 | 00010001 | TheFranswer | Nealefelaen the Cult Member & Katara the Witch | :white_large_square: |
 | 18 | 21114 | Old School Mafia | nanalynch | Town | :white_large_square: |
 | 19 | 21163 | Banshee | joeytribbiani and esker | Town | :white_large_square: |
 | 20 | 21217 | Shall We Play a Game? | orctin | Town | [:white_check_mark:](../../blob/main/btn/btn-20.xlsx) |
+| 21 | 21249 | Batter Up | orctin | Town | :white_large_square: |
+| 22 | 21304 | The Future at Stake | Faith | Town | :white_large_square: |
+| 23 | 21367 | Small Town Mystery | GhostRaver | Town | :white_large_square: |
+| 24 | 21421 | Strung up from the Sky | nanalynch and Ineluctable | Faith & Katara the Aliens | :white_large_square: |
+| 25 | 21469 | The Gift of Death | nanalynch and Katara | joeytribibani and orctin the Lovers | :white_large_square: |
+| 26 | 21519 | Through the Stargate | TheFranswer | Town | :white_large_square: |
+| 27 | 21641 | Another Beautiful Day | orctin | Mafia | :white_large_square: |
+| 28 | 21749 | Halloween Massacre | GhostRaver | Mafia | :white_large_square: |
+| 29 | 21852 | Pretty Little Liars | esker | Stalemate | :white_large_square: |
+| 30 |  |  |  |  | :white_large_square: |
