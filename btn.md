@@ -39,4 +39,14 @@
 | 37 | 22743 | Battlestar Galactica | Palindrome | Town | :white_large_square: |
 | 38 | 22859 | Trust Issues | orctin and Targaryen | Squad of Fury (Mafia) | :white_large_square: |
 | 39 | 22958 | Words Have Power | TheFranswer | JackInTheBox the Psycho | :white_large_square: |
-| 40 |  |  |  |  | :white_large_square: |
+| 40 | 23026 | Dexter | GhostRaver | Town | :white_large_square: |
+| 41 | 23119 | The World at War | distructospin | The Allies (Town) | :white_large_square: |
+| 42 | 23169 | Seinfeld | ricercar | Mafia | :white_large_square: |
+| 43 | 23311 | Monsters Inside and Outside | Bliepo and Palindrome | The Vampires | :white_large_square: |
+| 44 | 23403 | Mortar | auntiepepper | Mafia | :white_large_square: |
+| 45 | 23477 | Frozen Alive | auntipepper | Town | :white_large_square: |
+| 46 | 23577 | The Awesomeness of Cats | Faith and esker | Town | :white_large_square: |
+| 47 | 23693 | Rick & Morty | mkvGOD | Faith & phphospholipid (Rick & Morty) | :white_large_square: |
+| 48 | 23795 | Monty Python | MrMichael and JackInTheBox | Town | [:white_check_mark:](../../blob/main/btn/btn-48.xlsx) |
+| 49 | 23949 | Don't Panic | TheFranswer | Mafia | :white_large_square: |
+| 50 |  |  |  |  | :white_large_square: |
