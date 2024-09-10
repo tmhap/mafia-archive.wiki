@@ -29,4 +29,14 @@
 | 27 | 21641 | Another Beautiful Day | orctin | Mafia | :white_large_square: |
 | 28 | 21749 | Halloween Massacre | GhostRaver | Mafia | :white_large_square: |
 | 29 | 21852 | Pretty Little Liars | esker | Stalemate | :white_large_square: |
-| 30 |  |  |  |  | :white_large_square: |
+| 30 | 21993 | Mafia with a Twist of Lime | thepineman | Town | :white_large_square: |
+| 31 | 22107 | Battle of the Gods | orctin | The Egyptians (Mafia) | :white_large_square: |
+| 32 | 22239 | Simpsons did it | Palindrome | Mafia | :white_large_square: |
+| 33 | 22360 | Mystery Hotel | GhostRaver | Town | :white_large_square: |
+| 34 | 22466 | Villainous Intent | TheFranswer | Town | :white_large_square: |
+| 35 | 22579 | Game #35 | orctin | Mafia | :white_large_square: |
+| 36 | 22665 | No Funny "Bus"iness | orctin | Town | :white_large_square: |
+| 37 | 22743 | Battlestar Galactica | Palindrome | Town | :white_large_square: |
+| 38 | 22859 | Trust Issues | orctin and Targaryen | Squad of Fury (Mafia) | :white_large_square: |
+| 39 | 22958 | Words Have Power | TheFranswer | JackInTheBox the Psycho | :white_large_square: |
+| 40 |  |  |  |  | :white_large_square: |
