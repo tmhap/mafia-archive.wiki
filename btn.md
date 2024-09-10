@@ -9,7 +9,7 @@
 | 7 | 20530 | Stormy Times | Faith | Mafia | :white_large_square: (image gone) |
 | 8 | 20559 | Merry X'mas and Happy New Year | joeytribbiani | Stalemate | [:white_check_mark: (image only)](../../blob/main/btn/btn-8.png) |
 | 9 | 20613 | Death Comes to Town | GhostRaver | Mafia | [:white_check_mark: (image only)](../../blob/main/btn/btn-9.png) |
-| 10 | 20661 | The Conspiracy | Faith | Town | [:white_check_mark:](../../blob/main/btn/btn-20.xlsx) |
+| 10 | 20661 | The Conspiracy | Faith | Town | [:white_check_mark:](../../blob/main/btn/btn-10.xlsx) |
 | 11 | 20726 | Boat To Nowhere | TheFranswer | Loyal Crew (Town) | :white_large_square: (image gone) |
 | 12 | 20796 | Ghost's Psycho Horror Show | GhostRaver | League of Assassins (Mafia) | :white_large_square: (file share gone) |
 | 13 | 20865 | Insanity | GhostRaver | Town | :white_large_square: (google drive gone) |
@@ -49,4 +49,22 @@
 | 47 | 23693 | Rick & Morty | mkvGOD | Faith & phphospholipid (Rick & Morty) | :white_large_square: |
 | 48 | 23795 | Monty Python | MrMichael and JackInTheBox | Town | [:white_check_mark:](../../blob/main/btn/btn-48.xlsx) |
 | 49 | 23949 | Don't Panic | TheFranswer | Mafia | :white_large_square: |
-| 50 |  |  |  |  | :white_large_square: |
+| 50 | 24063 | The Burden of Proof | mkvGOD | Mafia | :white_large_square: |
+| 51 | 24161 | Archer | HHughes and MrMichael | Town | :white_large_square: |
+| 52 | 24482 | Chaos in South Park | mkvGOD and MrMichael | Town | :white_large_square: |
+| 53 | 24832 | Xenomorph | MrMichael and Chikbik | Town | :white_large_square: |
+| 54 | 24981 | KISS and Make Up | esker | Yakuza | :white_large_square: |
+| 55 | 25094 | The Simple Things in Life | mkvGOD | Town | :white_large_square: |
+| 56 | 25311 | It's just a game | Bliepo | Stalemate | :white_large_square: |
+| 57 | 25430 | Free Enterprise | TheFranswer | Town and Third Party | :white_large_square: |
+| 58 | 25778 | Get a Clue | TimeLine | Town | :white_large_square: |
+| 59 | 26003 | Party at kenyz's | ion | Town | :white_large_square: |
+| 60 | 26197 | Untitled | alyrianease | Town | :white_large_square: |
+| 61 | 28706 | Rick & Morty 2 | mkvGOD | Cult | :white_large_square: |
+| 62 | 28825 | It's Always Sunny at BTN | mkvGOD | Town | [:white_check_mark:](../../blob/main/btn/btn-62.xlsx) |
+| 63 | 29038 | Medieval Madness | mkvGOD | Isengard | [:white_check_mark:](../../blob/main/btn/btn-63.xlsx) |
+| 64 | 31279 | Computer Aided Enrichment | TheFranswer | Town | :white_large_square: |
+| 65 | 32137 | Medieval Madness II | mkvGOD | TheFranswer the Rat | [:white_check_mark:](../../blob/main/btn/btn-65.xlsx) |
+| 66 | 34063 | It's halloween horror time! | Bliepo and TheFranswer | Town | [:white_check_mark:](../../blob/main/btn/btn-66.xlsx) |
+| 67 | 35476 | Scales of Justice | corrigan | Town | :white_large_square: |
+| 68 |  |  |  |  | :white_large_square: |
