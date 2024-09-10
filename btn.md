@@ -10,10 +10,10 @@
 | 8 | 20559 | Merry X'mas and Happy New Year | joeytribbiani | Stalemate | [:white_check_mark: (image only)](../../blob/main/btn/btn-8.png) |
 | 9 | 20613 | Death Comes to Town | GhostRaver | Mafia | [:white_check_mark: (image only)](../../blob/main/btn/btn-9.png) |
 | 10 | 20661 | The Conspiracy | Faith | Town | [:white_check_mark:](../../blob/main/btn/btn-20.xlsx) |
-| 11 | 20726 | Boat To Nowhere | TheFranswer | Loyal Crew (Town) | :white_large_square: |
-| 12 | 20796 | Ghost's Psycho Horror Show | GhostRaver | League of Assassins (Mafia) | :white_large_square: |
-| 13 | 20865 | Insanity | GhostRaver | Town | :white_large_square: |
-| 14 | 20920 | Prisoner Mafia | TheFranswer | Prisoners (Town) | :white_large_square: |
+| 11 | 20726 | Boat To Nowhere | TheFranswer | Loyal Crew (Town) | :white_large_square: (image gone) |
+| 12 | 20796 | Ghost's Psycho Horror Show | GhostRaver | League of Assassins (Mafia) | :white_large_square: (file share gone) |
+| 13 | 20865 | Insanity | GhostRaver | Town | :white_large_square: (google drive gone) |
+| 14 | 20920 | Prisoner Mafia | TheFranswer | Prisoners (Town) | :white_large_square: (image gone) |
 | 15 | 20998 | Orc Special (end of game lost) | orctin | Cult | :white_large_square: |
 | 16 | Game lost | due to site data loss | nanalynch | (Mafia Expected) | :white_large_square: |
 | 17 | 21036 | 00010001 | TheFranswer | Nealefelaen the Cult Member & Katara the Witch | :white_large_square: |
