@@ -14,8 +14,8 @@
 | 12 | 20796 | Ghost's Psycho Horror Show | GhostRaver | League of Assassins (Mafia) | :white_large_square: (file share gone) |
 | 13 | 20865 | Insanity | GhostRaver | Town | :white_large_square: (google drive gone) |
 | 14 | 20920 | Prisoner Mafia | TheFranswer | Prisoners (Town) | :white_large_square: (image gone) |
-| 15 | 20998 | Orc Special (end of game lost) | orctin | Cult | :white_large_square: |
-| 16 | Game lost | due to site data loss | nanalynch | (Mafia Expected) | :white_large_square: |
+| 15 | 20998 | Orc Special | orctin | Cult | :white_large_square: (end of game lost) |
+| 16 | Game lost | due to site data loss | nanalynch | (Mafia Expected) | :white_large_square: (google drive gone) |
 | 17 | 21036 | 00010001 | TheFranswer | Nealefelaen the Cult Member & Katara the Witch | :white_large_square: |
 | 18 | 21114 | Old School Mafia | nanalynch | Town | :white_large_square: |
 | 19 | 21163 | Banshee | joeytribbiani and esker | Town | :white_large_square: |
