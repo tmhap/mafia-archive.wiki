@@ -1,5 +1,4 @@
-Status pages:
+Guides:
 
-* [btn](btn)
-* [ptp](ptp)
-* [red](red)
+* [Uploading from the web interface](upload)
+* [Editing](editing)
